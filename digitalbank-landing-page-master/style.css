@@ -1,0 +1,65 @@
+```css
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400    700&display=swap'); 
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; background-color: hsl(0, 0%, 98%); color: hsl(233, 8%, 62%); }
+    header { display: flex; justify-content: space-between; align-items: center; padding
+: 20px; background-color: hsl(0, 0%, 100%); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+    .logo { height: 40px; }
+    .request-invite { background-color: hsl(136, 65%, 51%); color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 16px; }
+
+    .menu-icon { display: none; height: 24px; cursor: pointer; }
+    .nav-links { display: none; position: absolute; top: 60px; right: 0; background-color: white; width: 250px; box-shadow:
+  0 2px 4px rgba(0, 0, 0, 0.1); padding: 20px; }
+    .nav-links ul { list-style: none; padding: 0; margin: 0; }
+    .nav-links li { margin: 15px 0; }
+    .nav-links a { text-decoration: none; color: hsl(233, 8%, 62%); font-weight: bold; }
+    .close-icon { display: block; height: 24px; cursor: pointer; position: absolute; top: 20px; right: 20px; }
+
+    @media (max-width: 768px) {
+      .menu-icon { display: block; }
+      header nav { display: none; }
+      .nav-links { display: block; }
+    }
+
+    main { padding: 20px; }
+    h1, h2, h3 { color: hsl(233, 8%, 24%); }
+    p { line-height: 1.6; }
+    .features { display: flex; flex-wrap: wrap; gap: 20px; }
+    .feature { flex: 1; min-width: 250px; background-color: 
+hsl(0, 0%, 100%); padding: 20px; border-radius: 10px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+    .cta { text-align: center; margin-top: 40px; } 
+    .cta button { background-color: hsl(136, 65%, 51%); color: white; border: none; padding: 15px 30px; border-radius: 5px; font-size: 18px; cursor: pointer; }  
+    footer { text-align: center; padding: 20px; background-color: hsl(0, 0%, 100%); color: hsl(233, 8%, 62%); }
+    footer a { color: hsl(228, 45%, 44%); text-decoration: none; }  
+    footer a:hover { text-decoration: underline; }
+    .footer-links { display: flex; justify-content: center; gap: 20px; margin-top: 10px; }
+    .footer-links a { color: hsl(233, 8%, 62%); font-weight: bold; }
+    .footer-links a:hover { color: hsl(228, 45%, 44%); }
+    .social-icons { display: flex; justify-content: center; gap: 15px ; margin-top: 10px; }
+    .social-icons a { color: hsl(233, 8%, 62%       ); font-size: 24px; text-decoration: none; }
+    .social-icons a:hover { color: hsl(228, 45%, 44   %); }
+    .social-icons i { transition: color 0.3s ease; }                  
+    .social-icons i:hover { color: hsl(228, 45%, 44%); }            
+    .footer-attribution { font-size: 11px; color: hsl(233, 8%, 62%); margin-top: 10px; }  
+    .footer-attribution a { color: hsl(228, 45%, 44%); text-decoration: none; }     
+    .footer-attribution a:hover { text-decoration: underline; }     
+    .footer-attribution p { margin: 0; }
+    .footer-attribution p a { color: hsl(228, 45%, 44%); }
+    .footer-attribution p a:hover { text-decoration: underline; }       
+    .footer-attribution p span { color: hsl(233, 8%, 62%); }    
+    .footer-attribution p span a { color: hsl(228, 45%, 44%); } 
+    .footer-attribution p span a:hover { text-decoration: underline; }    
+    .footer-attribution p span a:visited { color: hsl(228, 45%, 44%); } 
+    .footer-attribution p span a:visited:hover { text-decoration: underline; }  
+    .footer-attribution p span a:focus { outline: none; } 
+    .footer-attribution p span a:focus:hover { text-decoration: underline; }
+    .footer-attribution p span a:focus:visited { color: hsl(228 , 45%, 44%); }
+    .footer-attribution p span a:focus:visited:hover { text-decoration: underline;  }
+    .footer-attribution p span a:focus:active { color: hsl(228, 45%, 44%); }
+    .footer-attribution p span a:focus:active:hover { text-decoration: underline; }
+    .footer-attribution p span a:focus:active:visited { color: hsl(228, 45%, 44%); }
+    .footer-attribution p span a:focus:active:visited:hover { text-decoration: underline; }
+    .footer-attribution p span a:focus:active:visited:focus { outline:        none; }
+    .footer-attribution p span a:focus:active:visited:focus:hover { text            -decoration: underline; }
+    .footer-attribution p span a:focus:active:visited:focus:active { color: hsl(228, 45%, 44%); }     

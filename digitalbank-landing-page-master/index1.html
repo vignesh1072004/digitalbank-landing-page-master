@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digitalbank</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero-section {
+      padding: 80px 0;
+      background-color: #f8f9fa;
+    }
+    .hero-image {
+  position: relative;
+}
+
+.mockup-bg-shape {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  max-width: 600px;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+    .hero-image img {
+      width: 100%;
+      max-width: 500px;
+    }
+    .features-section {
+      background-color: #f1f5f9;
+      padding: 60px 0;
+    }
+    .features-section .icon {
+      font-size: 2rem;
+      color: #10b981;
+    }
+    .btn-invite {
+      background-color: #10b981;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      padding: 10px 20px;
+    }
+    .btn-invite:hover {
+      background-color: #0f9e73;
+    }
+    footer {
+      background-color: #1e293b;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="#">Digitalbank</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav me-3">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Careers</a></li>
+      </ul>
+      <a href="#" class="btn btn-invite">Request Invite</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h1>Next generation<br>digital banking</h1>
+        <p class="mt-3">Take your financial life online. Your Digitalbank account will be a one-stop-shop for spending, saving, budgeting, investing, and much more.</p>
+        <a href="#" class="btn btn-invite mt-3">Request Invite</a>
+      </div>
+      <div class="col-md-6 text-center hero-image position-relative">
+  <img src="images/bg-intro-desktop.svg" class="mockup-bg-shape" alt="Background Shape">
+  <img src="images/image-mockups.png" class="img-fluid position-relative" style="z-index: 2;" alt="App Mockup">
+</div>
+
+</section>
+
+<section class="features-section text-center">
+  <div class="container">
+    <h2 class="mb-4">Why choose Digitalbank?</h2>
+    <p class="mb-5">We leverage Open Banking to turn your bank account into your financial hub. Control your finances like never before.</p>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="icon mb-2"><img src="images/icon-api.svg"" srcset=""></div>
+        <h5>Online Banking</h5>
+        <p>Keep track of your finances wherever you are in the world.</p>
+      </div>
+      <div class="col-md-3">
+        <div class="icon mb-2"><img src="images/icon-budgeting.svg" alt="" sizes="" srcset=""></div>
+        <h5>Simple Budgeting</h5>
+        <p>See exactly where your money goes each month.</p>
+      </div>
+      <div class="col-md-3">
+        <div class="icon mb-2"><img src="images/icon-onboarding.svg" alt="" sizes="" srcset=""></div>
+        <h5>Fast Onboarding</h5>
+        <p>Open your account in minutes and get started right away.</p>
+      </div>
+      <div class="col-md-3">
+        <div class="icon mb-2"><img src="images/icon-online.svg" alt="" srcset=""></div>
+        <h5>Open API</h5>
+        <p>Manage all accounts from one place. It's never been easier.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-white">
+   <div class="container">
+    <h2 class="mb-4">Latest Articles</h2>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/image-currency.jpg" class="card-img-top" alt="Currency">
+          <div class="card-body">
+            <small class="text-muted">By Claire Robinson</small>
+            <h6 class="mt-2 fw-bold">Receive money in any currency with no fees</h6>
+            <p class="text-muted small">The world is getting smaller and we're becoming more mobile...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/image-restaurant.jpg" class="card-img-top" alt="Restaurant">
+          <div class="card-body">
+            <small class="text-muted">By Wilson Hutton</small>
+            <h6 class="mt-2 fw-bold">Treat yourself without worrying about money</h6>
+            <p class="text-muted small">Our simple budgeting feature allows you to separate...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/image-plane.jpg" class="card-img-top" alt="Plane">
+          <div class="card-body">
+            <small class="text-muted">By Wilson Hutton</small>
+            <h6 class="mt-2 fw-bold">Take your Digitalbank card wherever you go</h6>
+            <p class="text-muted small">We want you to enjoy your travels. That's why we don't charge...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/image-confetti.jpg" class="card-img-top" alt="Confetti">
+          <div class="card-body">
+            <small class="text-muted">By Claire Robinson</small>
+            <h6 class="mt-2 fw-bold">Our invite-only Beta accounts are now live!</h6>
+            <p class="text-muted small">After a lot of hard work by the whole team, we're excited...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-white mt-5">
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Digitalbank</h5>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white me-3"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white me-3"><i class="bi bi-pinterest"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-md-2">
+        <h6 class="fw-bold">About Us</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2">
+        <h6 class="fw-bold">Careers</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Support</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 text-md-end mt-4 mt-md-0">
+        <a href="#" class="btn btn-invite">Request Invite</a>
+      </div>
+    </div>
+    <hr class="bg-secondary my-4">
+    <p class="text-center small mb-0">&copy; Digitalbank. All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
